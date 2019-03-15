@@ -1,4 +1,4 @@
-# Hello
+### Hello
 
 Studio Visit App is:
 - a slick but informal scheduling tool
