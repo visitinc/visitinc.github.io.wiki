@@ -1,1 +1,1 @@
-Patrick Steadman is an engineer and co-founder of Computer Lab. 
+[Patrick Steadman](https://ptsteadman.com/) is an engineer and co-founder of Computer Lab. 
