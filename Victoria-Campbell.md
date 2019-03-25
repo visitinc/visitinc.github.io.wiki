@@ -1,1 +1,1 @@
-Victoria Campbell is an artist. 
+Victoria Campbell is an artist based in New York City. 
