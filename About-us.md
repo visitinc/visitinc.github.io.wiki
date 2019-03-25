@@ -5,5 +5,7 @@ Art: the development of the programs, routines, and symbolic languages that cont
 We're a team of artists and engineers working to develop software for the arts. And the arts, for software. 
 
 Founders
+
 Victoria Campbell
+
 Patrick Steadman 
