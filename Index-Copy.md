@@ -1,6 +1,6 @@
-### [Hello](https://github.com/visitinc/visitinc.github.io/wiki/About-Us)
+## [Hello, World.](https://github.com/visitinc/visitinc.github.io/wiki/About-Us)
 
-Studio Visit App is:
+The Studio Visit App is:
 - a slick and informal scheduling tool
 - a place to document and share your work
 - an index of practices searchable by location, medium, gender, discourse, and more
