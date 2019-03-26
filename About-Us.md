@@ -13,8 +13,10 @@ We're a team of artists and engineers working to develop software for the arts. 
 
 ### Advisors
 
-* _________
-* _________
-* _________
-* _________
-* _________
+* Anonymous
+* Anonymous
+* Anonymous
+* Anonymous
+* Anonymous
+* Anonymous
+* Anonymous
