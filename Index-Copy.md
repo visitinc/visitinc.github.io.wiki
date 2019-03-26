@@ -1,4 +1,4 @@
-## [Hello, World.](/about)
+## [Hello, World.](https://studiovisit.app/about)
 
 The Studio Visit App is:
 - a slick and informal scheduling tool
