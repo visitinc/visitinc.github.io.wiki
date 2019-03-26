@@ -1,4 +1,4 @@
-## [Hello, World.](https://github.com/visitinc/visitinc.github.io/wiki/About-Us)
+## [Hello, World.](/about)
 
 The Studio Visit App is:
 - a slick and informal scheduling tool
