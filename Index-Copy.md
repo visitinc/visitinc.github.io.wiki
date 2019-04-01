@@ -1,7 +1,7 @@
 ## [Hello, World.](/about)
 
 The Studio Visit App is:
-- a slick and informal scheduling tool
+- an informal scheduling tool
 - a place to document and share your work
 - an index of practices searchable by location, medium, gender, discourse, and more
 - a federation of safe, user-moderated communities 
